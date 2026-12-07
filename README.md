@@ -1,29 +1,34 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:3572A5&height=170&section=header&text=Stephen%20Tee&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Applied%20Statistics%20%40%20University%20of%20Malaya%20%C2%B7%20AI%20%26%20Data%20Engineering&descSize=16&descAlignY=58" alt="Stephen Tee" width="100%">
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/stephen-tee-9297182a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Kuala%20Lumpur-Malaysia-555?style=flat" alt="Kuala Lumpur, Malaysia">
+  <samp>
+    <a href="https://www.linkedin.com/in/stephen-tee-9297182a0/">linkedin</a> ·
+    <a href="#selected-work">work</a> ·
+    <a href="#recognition">recognition</a> ·
+    kuala lumpur
+  </samp>
 </p>
 
-First Class Computer Science graduate (Lancaster University), now doing an MSc in Applied Statistics. I build AI agents and data pipelines for real decision-makers.
+### Hi, I'm Stephen 👋
 
-## Featured projects
+I turn messy business problems into AI products that executives actually sign off on.
 
-<a href="https://github.com/Karma0151235/Hackermen_GIGABYTExNvidia_Hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aegis999-dark.svg"><img src="assets/cards/aegis999-light.svg" alt="Aegis999" width="100%"></picture></a>
+I'm an **AI Forward Deployed Engineer Intern at Axium Industries Group**, building agentic proofs of concept for C-suites at tier-1 multinationals, and an **MSc Applied Statistics** student at the University of Malaya.
 
-<a href="https://github.com/Karma0151235/Hacklab2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hacklab-dark.svg"><img src="assets/cards/hacklab-light.svg" alt="Market Intelligence Platform" width="49%"></picture></a>
-<a href="https://github.com/Karma0151235/mst-golf_figma-make-a-thon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mst-golf-dark.svg"><img src="assets/cards/mst-golf-light.svg" alt="MST Golf Arena" width="49%"></picture></a>
-<a href="https://github.com/Karma0151235/ilmucode-maustudy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/maustudy-dark.svg"><img src="assets/cards/maustudy-light.svg" alt="MauStudy" width="49%"></picture></a>
-<a href="https://github.com/Karma0151235/mf-neumf-hcam_yelp_dataset_CARS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hcam-neumf-dark.svg"><img src="assets/cards/hcam-neumf-light.svg" alt="HCAM-NeuMF" width="49%"></picture></a>
+Previously: Strategic Transformation at **AmBank** · Digital Transformation at **Junzo** · BSc Computer Science, First Class, at **Lancaster University** · **42 Malaysia**
 
-<sub>Fundamentals: C at 42 Malaysia (<a href="https://github.com/Karma0151235/Cursus42_Libft">Libft</a>, <a href="https://github.com/Karma0151235/Cursus42_ft_printf">ft_printf</a>, <a href="https://github.com/Karma0151235/Cursus42_get_next_line">get_next_line</a>) · competitive programming on <a href="https://github.com/Karma0151235/KattisProblems">Kattis</a></sub>
+## Selected work
 
-## Highlights
+| | What it is | Links |
+|---|---|---|
+| **Aegis999** | AI copilot built to save the "golden minute" in 999 ambulance dispatch, from speech triage to hospital pre-alert, with a human confirming every call. Built at the Gigabyte × NVIDIA DGX Spark Hackathon. | [Repo](https://github.com/Karma0151235/Hackermen_GIGABYTExNvidia_Hackathon) |
+| **Market Intelligence Platform** | **3rd place, AmBank HackLab 2.0.** A multi-agent RAG system that automated 60% of manual financial analysis, presented to AmBank's Group CFTO and leaders from Microsoft and Huawei. | [Repo](https://github.com/Karma0151235/Hacklab2.0) · [Demo](https://www.youtube.com/watch?v=ABiwPSwpz3g) |
+| **MST Golf Arena** | **Top 3 and 2× Sponsors' Choice, Figma Make-a-thon KL.** A product prototype for MST Golf Arena, built in Figma Make. | [Repo](https://github.com/Karma0151235/mst-golf_figma-make-a-thon) |
+| **MauStudy** | Pixel-art SPM revision game in BM and English, with spaced repetition and live multiplayer rooms. | [Play](https://brillion-nine.vercel.app) · [Repo](https://github.com/Karma0151235/ilmucode-maustudy) |
+| **HCAM-NeuMF** | Final year project: a context-aware recommender benchmarked against MF and NeuMF on Yelp. | [Repo](https://github.com/Karma0151235/mf-neumf-hcam_yelp_dataset_CARS) |
+
+## Recognition
 
 - Top 10 of 250+ teams, Sea × OpenAI Codex Regional Hackathon (2026)
 - 2nd Runner Up, Accenture Workshop & Case Day (2026)
 - Top 8% of 1,000+ teams, Talentbank Tech Hackathon (2026)
 
-## Stack
-
-[![Stack](https://skillicons.dev/icons?i=py,c,cpp,r,ts,react,fastapi,mysql,git,linux,bash&perline=11)](https://skillicons.dev)
+<sub>Toolkit: Python · SQL · R · C/C++ · Figma · Claude Code</sub>
