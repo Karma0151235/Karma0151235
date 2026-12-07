@@ -9,26 +9,32 @@
 
 ### Hi, I'm Stephen 👋
 
-I turn messy business problems into AI products that executives actually sign off on.
+<img src="assets/tagline.svg" alt="Building toward strategy consulting, product management and internal strategy" height="28">
 
-I'm an **AI Forward Deployed Engineer Intern at Axium Industries Group**, building agentic proofs of concept for C-suites at tier-1 multinationals, and an **MSc Applied Statistics** student at the University of Malaya.
+I work where strategy meets execution. I've written the business case that won a Group CFTO's sign-off to restructure a bank's project office, and built the AI proofs of concept that brought C-suites at tier-1 multinationals on board.
 
-Previously: Strategic Transformation at **AmBank** · Digital Transformation at **Junzo** · BSc Computer Science, First Class, at **Lancaster University** · **42 Malaysia**
+**Now:** AI Forward Deployed Engineer Intern at **Axium Industries Group** · **Master of Applied Statistics**, University of Malaya
+
+**Previously:** Strategic Transformation at **AmBank** · Digital Transformation at **Junzo** · BSc Computer Science, First Class, at **Lancaster University** · **42 Malaysia**
 
 ## Selected work
 
 | | What it is | Links |
 |---|---|---|
-| **Aegis999** | AI copilot built to save the "golden minute" in 999 ambulance dispatch, from speech triage to hospital pre-alert, with a human confirming every call. Built at the Gigabyte × NVIDIA DGX Spark Hackathon. | [Repo](https://github.com/Karma0151235/Hackermen_GIGABYTExNvidia_Hackathon) |
-| **Market Intelligence Platform** | **3rd place, AmBank HackLab 2.0.** A multi-agent RAG system that automated 60% of manual financial analysis, presented to AmBank's Group CFTO and leaders from Microsoft and Huawei. | [Repo](https://github.com/Karma0151235/Hacklab2.0) · [Demo](https://www.youtube.com/watch?v=ABiwPSwpz3g) |
-| **MST Golf Arena** | **Top 3 and 2× Sponsors' Choice, Figma Make-a-thon KL.** A product prototype for MST Golf Arena, built in Figma Make. | [Repo](https://github.com/Karma0151235/mst-golf_figma-make-a-thon) |
+| **Aegis** | AI copilot built to save the "golden minute" in 999 ambulance dispatch, from speech triage to hospital pre-alert, with a human confirming every call. Built at the Gigabyte × NVIDIA DGX Spark Hackathon. | [Repo](https://github.com/Karma0151235/Hackermen_GIGABYTExNvidia_Hackathon) |
+| **FinIntel** | **3rd place, AmBank HackLab 2.0.** Multi-agent market intelligence that automated 60% of manual financial analysis, presented to AmBank's Group CFTO and leaders from Microsoft and Huawei. | [Demo](https://www.youtube.com/watch?v=ABiwPSwpz3g) · [Repo](https://github.com/Karma0151235/Hacklab2.0) |
+| **MST Onboarding** | **Top 3 and 2× Sponsors' Choice, Figma Make-a-thon KL.** Onboarding, tutorial and location-finder flows for MST Golf Arena. | [Repo](https://github.com/Karma0151235/mst-golf_figma-make-a-thon) |
 | **MauStudy** | Pixel-art SPM revision game in BM and English, with spaced repetition and live multiplayer rooms. | [Play](https://brillion-nine.vercel.app) · [Repo](https://github.com/Karma0151235/ilmucode-maustudy) |
+| **Terang** | Public-works transparency portal that rebuilds Malaysia's infrastructure spending from public sources, with every figure cited. Built for Alibaba Cloud × Developer Kaki QodeFest 2026. | [Live](https://web-gules-five-55.vercel.app) · [Repo](https://github.com/Karma0151235/terang-alibaba) |
+| **Minto** | Decision copilot for retail operations: explains why a campaign missed plan, compares the options, and drafts an approval-ready brief with a receipt for every figure. | [Demo](https://minto-iota.vercel.app) · [Repo](https://github.com/Karma0151235/minto_HACKERMEN) |
 | **HCAM-NeuMF** | Final year project: a context-aware recommender benchmarked against MF and NeuMF on Yelp. | [Repo](https://github.com/Karma0151235/mf-neumf-hcam_yelp_dataset_CARS) |
+| **Protect Night City** | Arcade shooter built in Scratch for CS50 Week 0. | [Play](https://scratch.mit.edu/projects/1214415053) · [Repo](https://github.com/Karma0151235/CS50-Week-0-Scratch-Protect-Night-City) |
 
 ## Recognition
 
 - Top 10 of 250+ teams, Sea × OpenAI Codex Regional Hackathon (2026)
 - 2nd Runner Up, Accenture Workshop & Case Day (2026)
 - Top 8% of 1,000+ teams, Talentbank Tech Hackathon (2026)
+- Selected participant (30 of 300+ applicants), Oliver Wyman Ace the Case (2026)
 
-<sub>Toolkit: Python · SQL · R · C/C++ · Figma · Claude Code</sub>
+<sub>Toolkit: Python · SQL · R · C/C++ · Excel · Figma · Claude Code &nbsp;·&nbsp; Competitive programming on <a href="https://open.kattis.com/users/stephen-tee-wei-xin">Kattis</a></sub>
