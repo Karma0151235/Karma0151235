@@ -1,24 +1,24 @@
-# Hi, I'm Stephen 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:3572A5&height=170&section=header&text=Stephen%20Tee&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Applied%20Statistics%20%40%20University%20of%20Malaya%20%C2%B7%20AI%20%26%20Data%20Engineering&descSize=16&descAlignY=58" alt="Stephen Tee" width="100%">
 
-Applied Statistics master's student at the **University of Malaya**, with a First Class BSc in Computer Science from **Lancaster University**. I build AI agents and data pipelines that ship to real decision-makers, and I've done stints at AmBank and Axium Industries Group.
+<p align="center">
+  <a href="https://www.linkedin.com/in/stephen-tee-9297182a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Kuala%20Lumpur-Malaysia-555?style=flat" alt="Kuala Lumpur, Malaysia">
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stephen-tee-9297182a0/)
-![Kuala Lumpur](https://img.shields.io/badge/Kuala%20Lumpur-Malaysia-555?style=flat)
+First Class Computer Science graduate (Lancaster University), now doing an MSc in Applied Statistics. I build AI agents and data pipelines for real decision-makers.
 
 ## Featured projects
 
-| Project | What it is | Recognition |
-|---|---|---|
-| [**Aegis999**](https://github.com/Karma0151235/Hackermen_GIGABYTExNvidia_Hackathon) | AI decision support for ambulance dispatch in Greater KL, covering speech triage, unit ranking, OSRM routing and a hospital pre-alert. Runs on NVIDIA DGX Spark. | Gigabyte × NVIDIA DGX Spark Hackathon |
-| [**Market Intelligence Platform**](https://github.com/Karma0151235/Hacklab2.0) | Multi-agent RAG system (Milvus, FastAPI) that turns Bursa filings into cited financial insights. It automated 60% of manual analysis. | 🥉 AmBank HackLab 2.0 |
-| [**MST Golf Arena**](https://github.com/Karma0151235/mst-golf_figma-make-a-thon) | Product prototype built in Figma Make (React + Vite). | 🏆 Top 3 + 2× Sponsors' Choice, Figma Make-a-thon KL |
-| [**HCAM-NeuMF**](https://github.com/Karma0151235/mf-neumf-hcam_yelp_dataset_CARS) | Context-aware recommender benchmark on Yelp comparing MF, NeuMF and a hierarchical context-aware NeuMF. | Final year project |
-| [**Smart Recipe Analyzer**](https://github.com/Karma0151235/Smart_Recipe_Analyzer) | Full-stack LLM app (Next.js + FastAPI) with nutrition analytics, TF-IDF substitutions and prompt-injection guardrails. | |
-| [**research_harness**](https://github.com/Karma0151235/research_harness) | Plug-and-play harness for running research projects with AI agents (Claude Code / Codex). | |
+<a href="https://github.com/Karma0151235/Hackermen_GIGABYTExNvidia_Hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aegis999-dark.svg"><img src="assets/cards/aegis999-light.svg" alt="Aegis999" width="100%"></picture></a>
 
-**Fundamentals:** C coursework from 42 Malaysia ([Libft](https://github.com/Karma0151235/Cursus42_Libft), [ft_printf](https://github.com/Karma0151235/Cursus42_ft_printf), [get_next_line](https://github.com/Karma0151235/Cursus42_get_next_line)) and competitive programming ([Kattis](https://github.com/Karma0151235/KattisProblems)).
+<a href="https://github.com/Karma0151235/Hacklab2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hacklab-dark.svg"><img src="assets/cards/hacklab-light.svg" alt="Market Intelligence Platform" width="49%"></picture></a>
+<a href="https://github.com/Karma0151235/mst-golf_figma-make-a-thon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mst-golf-dark.svg"><img src="assets/cards/mst-golf-light.svg" alt="MST Golf Arena" width="49%"></picture></a>
+<a href="https://github.com/Karma0151235/ilmucode-maustudy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/maustudy-dark.svg"><img src="assets/cards/maustudy-light.svg" alt="MauStudy" width="49%"></picture></a>
+<a href="https://github.com/Karma0151235/mf-neumf-hcam_yelp_dataset_CARS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hcam-neumf-dark.svg"><img src="assets/cards/hcam-neumf-light.svg" alt="HCAM-NeuMF" width="49%"></picture></a>
 
-## Other highlights
+<sub>Fundamentals: C at 42 Malaysia (<a href="https://github.com/Karma0151235/Cursus42_Libft">Libft</a>, <a href="https://github.com/Karma0151235/Cursus42_ft_printf">ft_printf</a>, <a href="https://github.com/Karma0151235/Cursus42_get_next_line">get_next_line</a>) · competitive programming on <a href="https://github.com/Karma0151235/KattisProblems">Kattis</a></sub>
+
+## Highlights
 
 - Top 10 of 250+ teams, Sea × OpenAI Codex Regional Hackathon (2026)
 - 2nd Runner Up, Accenture Workshop & Case Day (2026)
