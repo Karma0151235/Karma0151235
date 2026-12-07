@@ -9,13 +9,11 @@
 
 ### Hi, I'm Stephen 👋
 
-<img src="assets/tagline.svg" alt="Building toward strategy consulting, product management and internal strategy" height="28">
-
 I work where strategy meets execution. I've written the business case that won a Group CFTO's sign-off to restructure a bank's project office, and built the AI proofs of concept that brought C-suites at tier-1 multinationals on board.
 
 **Now:** AI Forward Deployed Engineer Intern at **Axium Industries Group** · **Master of Applied Statistics**, University of Malaya
 
-**Previously:** Strategic Transformation at **AmBank** · Digital Transformation at **Junzo** · BSc Computer Science, First Class, at **Lancaster University** · **42 Malaysia**
+**Previously:** Strategic Transformation at **AmBank** · Digital Transformation at **Junzo** · BSc Computer Science, First Class, at **Lancaster University** · BA in Theology, Ministry and Mission at **St. Paul's Theological College** · **42 Malaysia**
 
 ## Selected work
 
